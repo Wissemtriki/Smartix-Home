@@ -1,77 +1,124 @@
-# Smart-Connect
+# 🏠 Smartix Home
 
-SmartConnect is an innovative solution that combines Altium, ESP8266, Pzem004T, Flutter app, and Firebase backend to create a smart home automation system. The system is designed to monitor and control electrical devices in the home, providing users with a convenient and efficient way to manage their power usage.
+Smartix Home is a **smart home automation system** that combines **Altium Designer**, **ESP8266**, **PZEM004T**, a **Flutter mobile application**, and a **Firebase backend** to provide intelligent monitoring and control of household electrical devices.
 
-The system consists of the ESP8266 microcontroller, Pzem004T power monitoring module, and Altium PCB design. The ESP8266 is used to connect the devices to the internet, while the Pzem004T monitors the power consumption of each device. The Altium PCB design ensures the system is reliable and secure.
+The system enables users to remotely manage home appliances while monitoring real-time energy consumption, offering a reliable and scalable IoT-based solution for modern smart homes.
 
-The Flutter app serves as the user interface, allowing users to view and control their devices remotely. The app is integrated with Firebase backend, providing secure cloud storage and real-time data synchronization.
+---
 
-- My IoT Project Altium + ESP8266 + Pzem004T + Flutter APP with Firebase Backend
-- I have developed all by myself and I would be happy to share my design,source and APK for testing purposes.
-- If you have any copyright issues please contact us via email: baobondev@gmail.com
-## Alitum Desgin 
+## 🔧 System Overview
+The hardware architecture is built around the **ESP8266 microcontroller**, which provides Wi-Fi connectivity and real-time communication with the cloud.  
+The **PZEM004T power monitoring module** is used to measure voltage, current, power, and energy consumption for connected devices.
 
-### Smart Controller Board 
+All electronic boards were **designed in Altium Designer**, ensuring electrical reliability, clean routing, and manufacturability.
 
-* Schematic
+The **Flutter mobile application** serves as the main user interface, while **Firebase** handles real-time data synchronization, authentication, and cloud storage.
 
-<img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/controller_schematic.PNG" width="1000"/>
+---
 
-* Pcb 3D
+## 🛠️ Technologies Used
+- ESP8266 (ESP8266-V12 / ESP8266-V7)
+- PZEM004T Energy Monitoring Module
+- Altium Designer (Schematic & PCB Layout)
+- Flutter (Mobile Application)
+- Firebase Realtime Database
+- Arduino IDE
 
-<img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/controller_pcblayout1.png" width="1000"/> <img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/controller_pcblayout2.png" width="1000"/>
+---
 
-### Smart Energy Board 
+## ⚡ Key Features
+- Real-time energy monitoring
+- Remote device control
+- Secure cloud-based data synchronization
+- Custom-designed PCB boards
+- Cross-platform Flutter mobile app
+- Scalable IoT architecture
 
-* Schematic
+---
 
-<img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/power_schematic.PNG" width="1000"/> 
+## 📐 Altium Design
 
-* Pcb 3D
+### Smart Controller Board
+#### Schematic
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/Capture%20d'écran%202026-01-13%20160630.png" width="1000"/>
 
-<img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/power_pcblayout1.png" width="1000"/> <img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/power_pcblayout2.png" width="1000"/>
+#### PCB 3D View
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/Capture%20d'écran%202026-01-13%20160015.png" width="1000"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/Capture%20d'écran%202026-01-13%20160211.png" width="1000"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/Capture%20d'écran%202026-01-13%20160114.png" width="1000"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/WhatsApp%20Image%202026-01-13%20at%2016.25.27hjyohjiol.jpeg" width="1000"/>
 
-## Embedded
-- Source code in EmbeddedSource
-- I use ESP8266-V12 and ESP8266-V7 with Pzem004T
-- You need to install Arduino IDE and setup ESP8266 Tool Board to Update Code
-- You need import library in EmbeddedSource to Arduino IDE 
+---
 
+### Smart Energy Board
+#### Schematic
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/Capture%20d'écran%202026-01-13%20160401.png" width="1000"/>
 
-## Mobile App Design
-* Smart Connect help controller Smart Connect Controller && read Energy Smart Powwer
-* My Flutter design animation challenge 
-#### Feature
-* This source code support to do project in school and learn Flutter
-* I have developed this app all by myself and I would be happy to share the APK of the app for testing purposes.
-#### Dowload
-[![Try in PWD](https://i.pinimg.com/originals/01/d9/53/01d95329a419f52751f875daf9d0f1aa.png)](https://github.com/quocbao238/Smart-Connect/raw/master/InstallAPK/Smart%20Connect.apk)
-#### Screenshot
- * Intro && Login Screen
- 
-<img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot1.png" width="400"/> <img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot2.png" width="400"/>
+#### PCB 3D View
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/Capture%20d'écran%202026-01-13%20160318.png" width="1000"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/Capture%20d'écran%202026-01-13%20160334.png" width="1000"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/Capture%20d'écran%202026-01-13%20160342.png" width="1000"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/WhatsApp%20Image%202026-01-13%20at%2016.17.24sdfsdf.jpeg" width="1000"/>
 
- * Home Screen
- 
- <img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot3.png" width="400"/>
- 
- * Favorite Devices Screen
- 
-<img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot4.png" width="400"/> <img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot5.png" width="400"/>
+---
 
- * Rooms Screen
- 
-<img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot6.png" width="400"/> <img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot7.png" width="400"/> <img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot8.png" width="400"/> <img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot9.png" width="400"/>
+## 🔌 Embedded System
+- Source code located in `EmbeddedSource`
+- Uses ESP8266 with PZEM004T
+- Programmed using Arduino IDE
+- Required ESP8266 board package and libraries must be installed
 
-* Power Screen
- 
-<img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot10.png" width="400"/> <img src="https://raw.githubusercontent.com/quocbao238/Smart-Connect/master/imagepath/screenshot11.png" width="400"/>
+---
 
-* Mobile App Video  : https://youtu.be/gOho6wkSMA8
-* Smart Connect Project Video : https://youtu.be/59hG29KTUPE
+## 📱 Mobile Application
+The Smartix Home mobile app allows users to:
+- Control smart devices remotely
+- Monitor real-time energy consumption
+- Visualize power usage with charts
+- Manage rooms and favorite devices
 
-#### Prequisites
+### Features
+- Fully developed using Flutter
+- Firebase backend integration
+- Designed for educational and real-world IoT applications
 
+### APK Download
+[Download Android APK](https://github.com/Wissemtriki/Smartix-Home/blob/main/InstallAPK/Smart%20Connect.apk)
+
+---
+
+## 📸 App Screenshots
+
+### Intro & Login
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot1.png" width="400"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot2.png" width="400"/>
+
+### Home Screen
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot3.png" width="400"/>
+
+### Favorite Devices
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot4.png" width="400"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot5.png" width="400"/>
+
+### Rooms
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot6.png" width="400"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot7.png" width="400"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot8.png" width="400"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot9.png" width="400"/>
+
+### Power Monitoring
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot10.png" width="400"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/screenshot11.png" width="400"/>
+
+---
+
+## 🎥 Project Videos
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/WhatsApp%20Video%202026-01-13%20at%2016.25.27.mp4" width="1000"/>
+<img src="https://github.com/Wissemtriki/Smartix-Home/blob/main/Images%20and%20Videos/WhatsApp%20Video%202026-01-13%20at%2016.25.29.mp4" width="1000"/>
+
+---
+
+## 📋 Prerequisites (Flutter)
 - simple_animations
 - supercharged
 - toast
@@ -83,18 +130,20 @@ The Flutter app serves as the user interface, allowing users to view and control
 - loading_animations
 - flutter_launcher_icons
 
-#### Android Version
-5.0 or up
+---
 
+## 📱 Android Support
+- Android 5.0 and above
 
-### Documenttation style & source
+---
 
-- https://dribbble.com/shots/7201905-Smart-Home-V2-0
-- https://dribbble.com/shots/7188415-Smart-Home-App-Login-Splash-Screen
-- https://dribbble.com/shots/7185723-Smart-Home-App
-- https://dribbble.com/shots/7166274-Smart-Home
+## 👤 Author
+**Wissem Triki**  
+Electrical & Embedded Systems Engineer  
+IoT • PCB Design • Embedded Systems • Mobile Development
 
-### Contact
-If you have any copyright issues please contact us via email: baobondev@gmail.com
+---
 
+## 📜 License
+This project is shared for educational and development purposes.
 
